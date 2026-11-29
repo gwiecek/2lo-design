@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="II Liceum Ogólnokształcące im. Jana III Sobieskiego w Krakowie. Szkoła z tradycją, licealiści z pasją.">
+  <title>II Liceum Ogólnokształcące im. Jana III Sobieskiego w Krakowie</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <style>
+    :root { --forest: #193b2b; --gold: #bd9850; --mist: #edf3ef; }
+    body { font-family: "DM Sans", sans-serif; color: #242724; }
+    h1, h2, h3, .serif { font-family: "Roboto Slab", Georgia, serif; }
+    .section-label { color: var(--gold); font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .section-label::before { content: ""; display: inline-block; width: 28px; height: 1px; margin: 0 12px 3px 0; background: var(--gold); }
+    .hero { background-image: linear-gradient(90deg, rgba(20, 45, 37, .76), rgba(20, 45, 37, .48)), url('img/budynek.jpg'); background-position: center center; background-size: cover; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #d5ab58; outline-offset: 4px; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+  <a href="#tresc" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:p-3">Przejdź do treści</a>
+  <header>
+    <div class="bg-[#193b2b] text-[11px] text-white/75">
+      <div class="mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 py-2 sm:px-8">
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-1"><span>ul. Jana III Sobieskiego 9, Kraków</span><span class="hidden text-white/40 sm:inline">|</span><a href="tel:+48124214593" class="hover:text-white">tel. 12 421 45 93</a></div>
+        <div class="hidden gap-6 sm:flex"><a href="#kontakt" class="hover:text-white">BIP</a><a href="#uczniowie" class="hover:text-white">e-Dziennik</a><a href="#kontakt" class="hover:text-white">Kontakt</a></div>
+      </div>
+    </div>
+    <div class="relative bg-white">
+      <div class="mx-auto flex min-h-[76px] max-w-[1180px] items-center justify-between gap-6 px-5 sm:px-8">
+        <a href="#poczatek" class="flex min-w-0 items-center gap-3" aria-label="II Liceum Ogólnokształcące, strona główna">
+          <img src="img/logo-new.png" alt="" class="h-11 w-11 shrink-0 object-contain">
+          <span class="min-w-0"><span class="serif block text-sm font-bold leading-tight">II Liceum Ogólnokształcące</span><span class="block text-[11px] text-stone-500">im. Jana III Sobieskiego w Krakowie</span></span>
+        </a>
+        <button id="menu-button" type="button" class="flex h-11 w-11 items-center justify-center text-[#193b2b] lg:hidden" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu" aria-hidden="true"></i></button>
+        <nav id="menu" aria-label="Nawigacja główna" class="absolute inset-x-0 top-full z-30 hidden border-t border-stone-100 bg-white px-5 pb-5 shadow-lg lg:static lg:flex lg:items-center lg:gap-8 lg:border-0 lg:p-0 lg:shadow-none">
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#o-nas">Szkoła</a>
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#historia">Historia</a>
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#o-nas">Nauczyciele</a>
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#uczniowie">Uczniowie</a>
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#rekrutacja">Rekrutacja</a>
+          <a class="block py-3 text-sm font-semibold hover:text-[#bd9850] lg:py-0" href="#aktualnosci">Aktualności</a>
+          <a class="mt-2 inline-flex rounded-sm bg-[#bd9850] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#a7823c] lg:mt-0" href="#rekrutacja">Dla Kandydatów</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <section id="poczatek" class="hero relative flex min-h-[520px] items-center text-white lg:min-h-[550px]">
+      <div class="mx-auto w-full max-w-[1180px] px-5 pb-36 pt-20 sm:px-8 lg:pb-24 lg:pt-24">
+        <p class="section-label mb-6">Od 1858 roku</p>
+        <h1 class="max-w-[740px] text-4xl font-bold leading-[1.16] sm:text-5xl lg:text-[60px]">Szkoła z tradycją,<br>licealiści z pasją.</h1>
+        <p class="mt-6 max-w-[580px] text-sm leading-7 text-white/80 sm:text-base">Jedno z najstarszych i najbardziej prestiżowych liceów w Krakowie.<br>Tutaj rodzą się pasje, tutaj kształtują się charaktery.</p>
+        <div id="rekrutacja" class="mt-7 flex flex-wrap gap-3"><a href="#kontakt" class="rounded-sm bg-[#bd9850] px-6 py-3.5 text-sm font-bold transition-colors hover:bg-[#a7823c]">Rekrutacja 2025/26</a><a href="#o-nas" class="rounded-sm border border-white/80 px-6 py-3.5 text-sm font-bold transition-colors hover:bg-white hover:text-[#193b2b]">Poznaj nas</a></div>
+      </div>
+      <div class="absolute inset-x-0 bottom-0 mx-auto flex w-full max-w-[1180px] justify-end px-5 sm:px-8">
+        <div class="grid w-full max-w-[370px] grid-cols-3 bg-[#bd9850] px-4 py-5 text-center sm:px-6">
+          <div><strong class="block text-2xl font-bold">165+</strong><span class="text-[10px] text-white/80">lat tradycji</span></div>
+          <div><strong class="block text-2xl font-bold">1200</strong><span class="text-[10px] text-white/80">uczniów</span></div>
+          <div><strong class="block text-2xl font-bold">40+</strong><span class="text-[10px] text-white/80">kół naukowych</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-nas" class="mx-auto grid max-w-[1180px] items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:gap-20 lg:py-28">
+      <div id="historia" class="relative pb-8 pr-6 sm:pr-8">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85" alt="Wnętrze zabytkowej biblioteki" class="aspect-[4/3] w-full rounded-sm object-cover" loading="lazy">
+        <div class="absolute bottom-0 right-0 bg-[#193b2b] px-7 py-6 text-white sm:px-9 sm:py-7"><strong class="serif block text-3xl">1858</strong><span class="mt-1 block text-xs text-white/70">Rok założenia szkoły</span></div>
+      </div>
+      <div>
+        <p class="section-label mb-4">O nas</p>
+        <h2 class="text-3xl font-bold leading-tight sm:text-4xl">Tradycja i nowoczesność w sercu Krakowa</h2>
+        <p class="mt-5 text-sm leading-7 text-stone-500">II Liceum Ogólnokształcące im. Jana III Sobieskiego to szkoła z ponad 160-letnią historią. Kształcimy kolejne pokolenia liderów łącząc solidną edukację klasyczną z nowoczesnymi metodami nauczania.</p>
+        <div id="uczniowie" class="mt-8 grid gap-x-6 gap-y-6 sm:grid-cols-2">
+          <div class="flex gap-3"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm bg-[#edf3ef] text-[#193b2b]"><i data-lucide="award" class="h-4 w-4" aria-hidden="true"></i></span><div><h3 class="font-sans text-xs font-bold">Prestiż i historia</h3><p class="mt-1 text-xs leading-5 text-stone-500">Założone w 1858 roku, liceum wychowało pokolenia wybitnych Polaków – naukowców, artystów i polityków.</p></div></div>
+          <div class="flex gap-3"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm bg-[#edf3ef] text-[#193b2b]"><i data-lucide="graduation-cap" class="h-4 w-4" aria-hidden="true"></i></span><div><h3 class="font-sans text-xs font-bold">Wysoka zdawalność</h3><p class="mt-1 text-xs leading-5 text-stone-500">Konsekwentnie osiągamy jedne z najwyższych wyników maturalnych w Małopolsce.</p></div></div>
+          <div class="flex gap-3"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm bg-[#edf3ef] text-[#193b2b]"><i data-lucide="flask-conical" class="h-4 w-4" aria-hidden="true"></i></span><div><h3 class="font-sans text-xs font-bold">Rozwinięta oferta</h3><p class="mt-1 text-xs leading-5 text-stone-500">Klasy o profilach: humanistycznym, mat-fiz, biologiczno-chemicznym i lingwistycznym.</p></div></div>
+          <div class="flex gap-3"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm bg-[#edf3ef] text-[#193b2b]"><i data-lucide="globe" class="h-4 w-4" aria-hidden="true"></i></span><div><h3 class="font-sans text-xs font-bold">Wymiana zagraniczna</h3><p class="mt-1 text-xs leading-5 text-stone-500">Współpracujemy ze szkołami w Niemczech, Francji i Czechach. Erasmus+ dla uczniów.</p></div></div>
+        </div>
+        <a href="#historia" class="mt-8 inline-flex items-center gap-2 text-xs font-bold text-[#ad863c] hover:text-[#193b2b]">Dowiedz się więcej o historii szkoły <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section id="aktualnosci" class="bg-[#edf3ef] py-20 lg:py-24">
+      <div class="mx-auto max-w-[1180px] px-5 sm:px-8">
+        <div class="mb-10 flex flex-wrap items-end justify-between gap-4"><div><p class="section-label mb-3">Aktualności</p><h2 class="text-3xl font-bold sm:text-4xl">Najnowsze wiadomości</h2></div><a href="#wiadomosci" class="text-xs font-bold text-[#ad863c] hover:text-[#193b2b]">Wszystkie aktualności <span aria-hidden="true">→</span></a></div>
+        <div id="wiadomosci" class="grid gap-6 md:grid-cols-3">
+          <article class="overflow-hidden rounded-sm bg-white"><a href="page.html" aria-label="Uczniowie Sobieskiego laureatami Olimpiady Matematycznej"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Uczniowie podczas wspólnej nauki" class="aspect-[16/9] w-full object-cover transition-opacity hover:opacity-90" loading="lazy"></a><div class="p-6"><p class="text-[10px] text-stone-400"><span class="mr-3 font-bold uppercase text-[#bd9850]">Osiągnięcia</span><time datetime="2025-05-15">15 maja 2025</time></p><h3 class="mt-3 text-sm font-bold leading-snug"><a href="page.html" class="hover:text-[#bd9850]">Uczniowie Sobieskiego laureatami Olimpiady Matematycznej</a></h3><p class="mt-3 text-xs leading-5 text-stone-500">Trójka naszych uczniów zdobyła medale na ogólnopolskim finale Olimpiady Matematycznej, w tym złoty medal dla Piotra K.</p></div></article>
+          <article class="overflow-hidden rounded-sm bg-white"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Uczniowie rozmawiający w szkole" class="aspect-[16/9] w-full object-cover" loading="lazy"><div class="p-6"><p class="text-[10px] text-stone-400"><span class="mr-3 font-bold uppercase text-[#bd9850]">Wydarzenie</span><time datetime="2025-05-10">10 maja 2025</time></p><h3 class="mt-3 text-sm font-bold leading-snug">Dzień Otwarty 2025 – zapraszamy kandydatów</h3><p class="mt-3 text-xs leading-5 text-stone-500">W sobotę 14 czerwca zapraszamy przyszłych uczniów i ich rodziców na Dzień Otwarty. Zapisy przez formularz online.</p></div></article>
+          <article class="overflow-hidden rounded-sm bg-white"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="Praca w laboratorium" class="aspect-[16/9] w-full object-cover" loading="lazy"><div class="p-6"><p class="text-[10px] text-stone-400"><span class="mr-3 font-bold uppercase text-[#bd9850]">Nauka</span><time datetime="2025-05-02">2 maja 2025</time></p><h3 class="mt-3 text-sm font-bold leading-snug">Nowa pracownia biologiczna otwarta</h3><p class="mt-3 text-xs leading-5 text-stone-500">Dzięki dofinansowaniu z Unii Europejskiej szkoła uruchomiła nowoczesną pracownię biologiczno-chemiczną z profesjonalnym wyposażeniem.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt" class="bg-[#193b2b] text-white">
+    <div class="mx-auto max-w-[1180px] px-5 pt-16 sm:px-8">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div><a href="#poczatek" class="flex items-center gap-3"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white"><img src="img/logo-new-no-bg.png" alt="" class="h-9 w-9 object-contain"></span><span><span class="serif block text-xs font-bold">II LO im. Jana III Sobieskiego</span><span class="block text-[10px] text-white/50">Kraków</span></span></a><address class="mt-6 text-xs not-italic leading-6 text-white/60">ul. Jana III Sobieskiego 9<br>30-058 Kraków<br><a href="tel:+48124214593" class="hover:text-white">tel. 12 421 45 93</a></address></div>
+        <div><h2 class="font-sans text-[10px] font-bold uppercase tracking-widest text-white/50">Szkoła</h2><ul class="mt-5 space-y-3 text-xs text-white/65"><li><a href="#o-nas" class="hover:text-white">O szkole</a></li><li><a href="#historia" class="hover:text-white">Historia</a></li><li><a href="#o-nas" class="hover:text-white">Dyrekcja</a></li><li><a href="#o-nas" class="hover:text-white">Nauczyciele</a></li><li><a href="#kontakt" class="hover:text-white">Dokumenty</a></li></ul></div>
+        <div><h2 class="font-sans text-[10px] font-bold uppercase tracking-widest text-white/50">Uczniowie</h2><ul class="mt-5 space-y-3 text-xs text-white/65"><li><a href="#uczniowie" class="hover:text-white">Samorząd uczniowski</a></li><li><a href="#uczniowie" class="hover:text-white">Koła zainteresowań</a></li><li><a href="#aktualnosci" class="hover:text-white">Projekty</a></li><li><a href="#aktualnosci" class="hover:text-white">Sukcesy</a></li><li><a href="#uczniowie" class="hover:text-white">Erasmus+</a></li></ul></div>
+        <div><h2 class="font-sans text-[10px] font-bold uppercase tracking-widest text-white/50">Rekrutacja</h2><ul class="mt-5 space-y-3 text-xs text-white/65"><li><a href="#rekrutacja" class="hover:text-white">Zasady rekrutacji</a></li><li><a href="#uczniowie" class="hover:text-white">Profile klas</a></li><li><a href="#rekrutacja" class="hover:text-white">Harmonogram</a></li><li><a href="#kontakt" class="hover:text-white">FAQ</a></li><li><a href="#kontakt" class="hover:text-white">Kontakt</a></li></ul></div>
+      </div>
+      <div class="mt-14 flex flex-wrap justify-between gap-3 border-t border-white/20 py-6 text-[10px] text-white/40"><p>© 2025 II Liceum Ogólnokształcące im. Jana III Sobieskiego w Krakowie</p><p>Polityka prywatności · BIP</p></div>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const menu = document.getElementById('menu');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Otwórz menu' : 'Zamknij menu');
+      menu.classList.toggle('hidden', isOpen);
+    });
+    menu.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        menu.classList.add('hidden');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Otwórz menu');
+      }
+    });
+    window.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+  </script>
+</body>
+</html>
